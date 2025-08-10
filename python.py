@@ -15,3 +15,4 @@ def calculate_average(scores):
 
 averages = calculate_average(students)
 print(f"Средний балл по предметам: {averages}")
+print("the end")
